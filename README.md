@@ -66,22 +66,24 @@
 
 Codeberg is a community-run, non-profit platform for hosting Git repositories and collaborating on free and open source software, operated by the Codeberg e.V. association in Germany. It runs on Forgejo (a community fork of Gitea) and exposes the Forgejo/Gitea-compatible REST API at https://codeberg.org/api/v1 for repositories, issues, pull requests, releases, Git content, users, and organizations. Access is free and donation-funded; requests authenticate with a personal access token or OAuth2.
 
-**Areas:** Code Hosting · Git · Git Hosting · Version Control · Repositories · Pull Requests · Issue Tracking · Open Source · Forgejo · Non-Profit
+**Areas:** Code Hosting · Version Control · Git Hosting · Repositories · Pull Requests · Issue Tracking · Open Source · Forgejo · Non-Profit
 
 ## Codeberg on APIs.io
 
 Everything profiled for Codeberg is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/codeberg/](https://apis.io/providers/codeberg/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (10)
 
-- [Codeberg Git Content API](https://apis.io/apis/codeberg/codeberg-git-content-api/) — Read and write repository files, list commits, and read the Git tree.
-- [Codeberg Issues API](https://apis.io/apis/codeberg/codeberg-issues-api/) — List, search, create, get, edit, and comment on issues.
 - [Codeberg Miscellaneous API](https://apis.io/apis/codeberg/codeberg-miscellaneous-api/) — Server metadata.
-- [Codeberg Organizations API](https://apis.io/apis/codeberg/codeberg-organizations-api/) — Get and manage organizations and their repositories.
-- [Codeberg Pull Requests API](https://apis.io/apis/codeberg/codeberg-pull-requests-api/) — List, create, get, update, and merge pull requests.
-- [Codeberg Releases API](https://apis.io/apis/codeberg/codeberg-releases-api/) — Manage repository releases attached to Git tags.
-- [Codeberg Repositories API](https://apis.io/apis/codeberg/codeberg-repositories-api/) — Create, search, get, edit, and delete repositories and their branches and tags.
-- [Codeberg Users API](https://apis.io/apis/codeberg/codeberg-users-api/) — Look up and search users and the authenticated account.
+- [Codeberg Activitypub API](https://apis.io/apis/codeberg/codeberg-activitypub-api/) — The activitypub API from Codeberg — 11 operation(s) for activitypub.
+- [Codeberg Admin API](https://apis.io/apis/codeberg/codeberg-admin-api/) — The admin API from Codeberg — 34 operation(s) for admin.
+- [Codeberg Issue API](https://apis.io/apis/codeberg/codeberg-issue-api/) — The issue API from Codeberg — 33 operation(s) for issue.
+- [Codeberg Notification API](https://apis.io/apis/codeberg/codeberg-notification-api/) — The notification API from Codeberg — 4 operation(s) for notification.
+- [Codeberg Organization API](https://apis.io/apis/codeberg/codeberg-organization-api/) — The organization API from Codeberg — 42 operation(s) for organization.
+- [Codeberg Package API](https://apis.io/apis/codeberg/codeberg-package-api/) — The package API from Codeberg — 5 operation(s) for package.
+- [Codeberg Repository API](https://apis.io/apis/codeberg/codeberg-repository-api/) — The repository API from Codeberg — 126 operation(s) for repository.
+- [Codeberg Settings API](https://apis.io/apis/codeberg/codeberg-settings-api/) — The settings API from Codeberg — 4 operation(s) for settings.
+- [Codeberg User API](https://apis.io/apis/codeberg/codeberg-user-api/) — The user API from Codeberg — 54 operation(s) for user.
 
 ### Published properties
 
@@ -92,6 +94,43 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Codeberg Agentic Access](https://apis.io/agentic-access/codeberg/codeberg-agentic-access/)
+
+#### JSON Schema (26)
+
+The data models the API reads and writes.
+
+- [AddTimeOption](https://apis.io/schemas/codeberg/codeberg-add-time-option/)
+- [CreateAccessTokenOption](https://apis.io/schemas/codeberg/codeberg-create-access-token-option/)
+- [CreateBranchProtectionOption](https://apis.io/schemas/codeberg/codeberg-create-branch-protection-option/)
+- [CreateHookOption](https://apis.io/schemas/codeberg/codeberg-create-hook-option/)
+- [CreateIssueCommentOption](https://apis.io/schemas/codeberg/codeberg-create-issue-comment-option/)
+- [CreateIssueOption](https://apis.io/schemas/codeberg/codeberg-create-issue-option/)
+- [CreateLabelOption](https://apis.io/schemas/codeberg/codeberg-create-label-option/)
+- [CreateOrgOption](https://apis.io/schemas/codeberg/codeberg-create-org-option/)
+- [CreateRepoOption](https://apis.io/schemas/codeberg/codeberg-create-repo-option/)
+- [CreateTeamOption](https://apis.io/schemas/codeberg/codeberg-create-team-option/)
+- [CreateUserOption](https://apis.io/schemas/codeberg/codeberg-create-user-option/)
+- [EditBranchProtectionOption](https://apis.io/schemas/codeberg/codeberg-edit-branch-protection-option/)
+- [EditIssueOption](https://apis.io/schemas/codeberg/codeberg-edit-issue-option/)
+- [EditLabelOption](https://apis.io/schemas/codeberg/codeberg-edit-label-option/)
+- [EditRepoOption](https://apis.io/schemas/codeberg/codeberg-edit-repo-option/)
+- [EditTeamOption](https://apis.io/schemas/codeberg/codeberg-edit-team-option/)
+- [EditUserOption](https://apis.io/schemas/codeberg/codeberg-edit-user-option/)
+- [ForgeLike](https://apis.io/schemas/codeberg/codeberg-forge-like/)
+- [MarkdownOption](https://apis.io/schemas/codeberg/codeberg-markdown-option/)
+- [MarkupOption](https://apis.io/schemas/codeberg/codeberg-markup-option/)
+- [MigrateRepoOptions](https://apis.io/schemas/codeberg/codeberg-migrate-repo-options/)
+- [Team](https://apis.io/schemas/codeberg/codeberg-team/)
+- [UpdateFileOptions](https://apis.io/schemas/codeberg/codeberg-update-file-options/)
+- [UpdateVariableOption defines the properties of the variable to update.](https://apis.io/schemas/codeberg/codeberg-update-variable-option/)
+- [User](https://apis.io/schemas/codeberg/codeberg-user/)
+- …and 1 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Codeberg Context](https://apis.io/jsonld/codeberg/codeberg-context/)
 
 #### Collections (9)
 
@@ -107,12 +146,33 @@ Postman and Open Collection request collections.
 - [Codeberg API (Forgejo) Git Content Repositories API](https://apis.io/collections/codeberg/open-codeberg-repositories-api/)
 - [Codeberg API (Forgejo) Git Content Users API](https://apis.io/collections/codeberg/open-codeberg-users-api/)
 
-#### Security (2)
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Codeberg Activitypub Api Phrasing Overlay](https://apis.io/overlays/codeberg/codeberg-activitypub-api-phrasing-overlay/)
+- [Codeberg Admin Api Phrasing Overlay](https://apis.io/overlays/codeberg/codeberg-admin-api-phrasing-overlay/)
+- [Codeberg Issue Api Phrasing Overlay](https://apis.io/overlays/codeberg/codeberg-issue-api-phrasing-overlay/)
+- [Codeberg Miscellaneous Api Phrasing Overlay](https://apis.io/overlays/codeberg/codeberg-miscellaneous-api-phrasing-overlay/)
+- [Codeberg Notification Api Phrasing Overlay](https://apis.io/overlays/codeberg/codeberg-notification-api-phrasing-overlay/)
+- [Codeberg Organization Api Phrasing Overlay](https://apis.io/overlays/codeberg/codeberg-organization-api-phrasing-overlay/)
+- [Codeberg Package Api Phrasing Overlay](https://apis.io/overlays/codeberg/codeberg-package-api-phrasing-overlay/)
+- [Codeberg Settings Api Phrasing Overlay](https://apis.io/overlays/codeberg/codeberg-settings-api-phrasing-overlay/)
+- [Codeberg User Api Phrasing Overlay](https://apis.io/overlays/codeberg/codeberg-user-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Codeberg API Rules](https://apis.io/rules/codeberg/codeberg-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Codeberg Authentication](https://apis.io/security/codeberg/codeberg-authentication/)
 - [Codeberg Domain Security](https://apis.io/security/codeberg/codeberg-domain-security/)
+- [Codeberg Vulnerability Disclosure](https://apis.io/security/codeberg/codeberg-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -138,34 +198,37 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://codeberg.org)
 - [Documentation](https://docs.codeberg.org)
+- [Getting started](https://docs.codeberg.org/getting-started/)
 - [Blog](https://blog.codeberg.org/)
-- [GitHub](https://github.com/forgejo/forgejo)
+- [Security](https://codeberg.org/forgejo/governance/src/branch/main/SECURITY-POLICY.md)
+- [Privacy policy](https://codeberg.org/codeberg/org/src/PrivacyPolicy.md)
+- [Status](https://status.codeberg.org/status/codeberg)
 
 ## API Evangelist rating
 
-**Kin Score 25.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 44.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 48.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 36.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -173,12 +236,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/codeberg/](https://apis.io/providers/codeberg/).
 
